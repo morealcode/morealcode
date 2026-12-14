@@ -1,10 +1,10 @@
 ## Wagwan 👋
 
-I'm Morealcode, a developer building within the Apple ecosystem.
+I'm Morealcode, a developer building apps.
 
 ### About me
 
-- I enjoy creating clean interfaces, smooth user flows, and mobile apps that feel simple and useful.
+- I enjoy creating clean interfaces, smooth user flows, and apps that feel simple and useful.
 - I care about user experience and how small details can make an app feel better.
 - My brain likes to give me app ideas right before I fall asleep.
 
